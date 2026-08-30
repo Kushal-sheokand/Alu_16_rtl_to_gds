@@ -1,6 +1,4 @@
-// ==========================================================
-// 1. ARITHMETIC MODULE (Addition & Subtraction)
-// ==========================================================
+// arithmetic section
 module alu_arithmetic (
     input  [15:0] A,
     input  [15:0] B,
@@ -19,9 +17,7 @@ module alu_arithmetic (
 endmodule
 
 
-// ==========================================================
-// 2. BOOLEAN MODULE (Bitwise Logic)
-// ==========================================================
+// boolean module
 module alu_boolean (
     input  [15:0] a,
     input  [15:0] b,
@@ -40,11 +36,7 @@ module alu_boolean (
     end
 
 endmodule
-
-
-// ==========================================================
-// 3. COMPARE MODULE
-// ==========================================================
+//compare module
 module alu_compare (
     input [15:0] a,
     input [15:0] b,
@@ -68,11 +60,7 @@ module alu_compare (
     end
 
 endmodule
-
-
-// ==========================================================
-// 4. SHIFTER MODULE
-// ==========================================================
+//shifter module
 module alu_shifter (
     input  signed [15:0] a,
     input  [3:0]         shamt,
@@ -90,11 +78,7 @@ module alu_shifter (
     end
 
 endmodule
-
-
-// ==========================================================
-// 5. COMBINATIONAL CORE
-// ==========================================================
+//combinational core 
 module alu_top_core (
     input  [15:0] A,
     input  [15:0] B,
@@ -154,11 +138,7 @@ module alu_top_core (
     assign ALU_Out = result_mux;
 
 endmodule
-
-
-// ==========================================================
-// 6. REGISTERED TOP LEVEL
-// ==========================================================
+// top level module
 module alu_registered (
 
     input         clk,
